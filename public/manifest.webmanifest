@@ -1,0 +1,17 @@
+{
+  "name": "Sathi — Adaptive AI Mentor",
+  "short_name": "Sathi",
+  "description": "Patient, PhD-level AI mentorship that detects confusion, adapts pace, and speaks your native language.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0F5C53",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/assets/track-school.jpg",
+      "sizes": "720x540",
+      "type": "image/jpeg"
+    }
+  ]
+}

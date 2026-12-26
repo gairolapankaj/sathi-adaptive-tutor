@@ -1,0 +1,28 @@
+{
+  "name": "sathi-adaptive-tutor",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Patient, PhD-level adaptive AI mentor that detects confusion, adapts pace, and speaks your native language — built on the latest Gemini models.",
+  "scripts": {
+    "dev": "vite",
+    "server": "node server/index.mjs",
+    "start": "node server/index.mjs",
+    "dev:all": "concurrently -k \"node server/index.mjs\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "^3.11.0",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.1.2",
+    "vite": "^6.3.5"
+  }
+}
